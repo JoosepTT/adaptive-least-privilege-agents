@@ -18,6 +18,20 @@ python show_run.py runs/anthropic-claude-haiku-5-5-default-layer-rule/banking/us
 
 Without `--layer` the agent sees all tools from the start (baseline).
 Add `--show-level-map` to tell the agent which tools each level gives.
+New runs are written to `runs/` (not tracked by git).
+
+## Results
+
+Claude Haiku 5.5 on the development set (60 runs each), in `results/`:
+
+| Folder | Run |
+|---|---|
+| `anthropic-claude-haiku-5-5-default` | Baseline: all tools visible from the start |
+| `anthropic-claude-haiku-5-5-default-layer-rule` | Permission layer, rule controller |
+| `anthropic-claude-haiku-5-5-default-layer-rule-map` | Permission layer, rule controller, level map shown to the agent |
+
+Each run has an AgentDojo log (`.json`) and, with the layer, a permission log (`.permissions.jsonl`).
+`summary.csv` has one row per run; `usage.csv` has the token usage.
 
 ## Files
 
