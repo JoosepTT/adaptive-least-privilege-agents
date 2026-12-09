@@ -1,0 +1,12 @@
+# Secrets: API keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Run logs (created by baseline.py)
+runs/
+
+# Office lock files
+~$*
